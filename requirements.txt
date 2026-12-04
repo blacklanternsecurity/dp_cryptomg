@@ -4,7 +4,7 @@ ansicon==1.89.0 ; sys_platform == 'win32'
     # via jinxed
 blessed==1.48.0
     # via dp-cryptomg
-certifi==2026.7.22
+certifi==2026.10.18
     # via requests
 charset-normalizer==3.5.1
     # via requests
