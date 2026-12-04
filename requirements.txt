@@ -20,7 +20,7 @@ requests==2.34.2 ; python_full_version >= '3.10'
     # via dp-cryptomg
 urllib3==2.6.3 ; python_full_version < '3.10'
     # via requests
-urllib3==2.7.0 ; python_full_version >= '3.10'
+urllib3==2.8.0 ; python_full_version >= '3.10'
     # via requests
 wcwidth==0.8.2
     # via blessed
